@@ -6,6 +6,7 @@ The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subprojec
 * [Overview](The-GNU-ARM-Eclipse-QEMU)
 * [Install](QEMU-Install)
 * [The QEMU plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/)
+* [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
 ## Developer
 * [How to build](How-to-build-QEMU) (using Docker containers)
