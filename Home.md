@@ -9,4 +9,4 @@
 
 ## Developer
 * [How to build QEMU](http://gnuarmeclipse.livius.net/wiki/How_to_build_QEMU) (using Docker containers)
-* [QEMU change log](http://gnuarmeclipse.livius.net/wiki/QEMU_change_log)
+* [QEMU change log](Change-Log)
