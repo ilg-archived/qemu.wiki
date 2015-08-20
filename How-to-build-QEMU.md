@@ -66,7 +66,7 @@ The script checks for them; if the script fails, install them and re-run.
 
 ### Docker images 
 
-The Docker images are available from [Docker Hub](https://hub.docker.com/u/ilegeul/). They were build using the Dockerfiles available from [ilg-ul/docker on GitHub](https://github.com/ilg-ul/docker).
+The Docker images are available from [Docker Hub](https://hub.docker.com/u/ilegeul/). They were build using the Dockerfiles available from [ilg-ul/docker](https://github.com/ilg-ul/docker) on GitHub.
 
 ## Download the build script 
 
@@ -80,7 +80,7 @@ curl -L https://sourceforge.net/p/gnuarmeclipse/se/ci/develop/tree/scripts/build
 
 ## Check the script 
 
-The script creates a temporary build **Work/qemu** folder in the the user home. Although not recommended, if for any reasons you need to change this,  you can redefine WORK_FOLDER variable before invoking the script.
+The script creates a temporary build **Work/qemu** folder in the the user home. Although not recommended, if for any reasons you need to change this, you can redefine WORK_FOLDER variable before invoking the script.
 
 ## Preload the Docker images 
 
