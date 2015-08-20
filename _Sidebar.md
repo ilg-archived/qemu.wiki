@@ -1,3 +1,2 @@
-[Overview](The-GNU-ARM-Eclipse-QEMU)
-
-[Install](QEMU-Install)
+* [Overview](The-GNU-ARM-Eclipse-QEMU)
+* [Install](QEMU-Install)
