@@ -6,7 +6,7 @@ The **GNU ARM Eclipse QEMU** is a fork of the public open-source [QEMU](http://w
 
 All **GNU ARM Eclipse QEMU** versions are available from the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/) page. To ease the file selection, platform specific subfolders were created.
 
-![The QEMU download section.](images/QEMUdownload.png)
+![The QEMU download section.](images/sourceforge-download.png)
 
 # Install
 
@@ -23,11 +23,11 @@ Select the win64 file for 64-bits machines and the win32 file for 32-bits machin
 
 Run the setup as usual.
 
-![QEMU Windows setup.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMU-Windows-Setup.png)
+![QEMU Windows setup.](images/windows-setup.png)
 
 It is recommended to keep the default install location:
 
-![The QEMU Windows default install folder.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMU-Windows-folder.png)
+![The QEMU Windows default install folder.](images/windows-folder.png)
 
 The default install location is:
 
@@ -35,7 +35,7 @@ The default install location is:
 
 The result is a structure like:
 
-![QEMU Windows folders layout.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMU-folders-layout.png)
+![QEMU Windows folders layout.](images/windows-install-folders.png)
 
 To check if QEMU starts, use the following command:
 
@@ -56,7 +56,7 @@ As the name implies, this is an OS X package, that can be installed on any recen
 
 Run the install as usual.
 
-![The QEMU OS X Install page.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMU-Mac-Install.png)
+![The QEMU OS X Install page.](images/mac-install.png)
 
 The package is installed in:
 
@@ -64,7 +64,7 @@ The package is installed in:
 
 and the result is a folder structure similar to:
 
-![The QEMU OS X install folders.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMU-Install-Folders.png)
+![The QEMU OS X install folders.](images/mac-install-folders.png)
 
 To check if QEMU starts, use:
 
