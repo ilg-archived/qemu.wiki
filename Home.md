@@ -10,3 +10,8 @@ The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subprojec
 ## Developer
 * [How to build](How-to-build-QEMU) (using Docker containers)
 * [Change log](Change-Log)
+
+Other links:
+* [QEMU Binaries for Windows](http://qemu.weilnetz.de)
+* the original [QEMU Windows build page](http://wiki.qemu.org/Hosts/W32)
+* [Docker images](https://registry.hub.docker.com/u/ilegeul/)
