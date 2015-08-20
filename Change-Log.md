@@ -6,56 +6,54 @@
 * stm32f411re added
 * nucleo-f411re board added
 * version 2.3.50-201508041609-dev released
-** Supported boards:
-*** Mapple - LeafLab Arduino-style STM32 microcontroller board (r5)
-*** NUCLEO-F103RB -  ST Nucleo Development Board for STM32 F1 series
-*** NUCLEO-F411RE - ST Nucleo Development Board for STM32 F4 series
-*** NetduinoGo  - Netduino GoBus Development Board with STM32F4
-*** NetduinoPlus2 - Netduino Development Board with STM32F4
-*** OLIMEXINO-STM32 - Olimex Mapple (Arduino-like) Development Board
-*** STM32-E407 - Olimex Development Board for STM32F407ZGT6
-*** STM32-H103 - Olimex Header Board for STM32F103RBT6
-*** STM32-P103 - Olimex Prototype Board for STM32F103RBT6
-*** STM32-P107 - Olimex Prototype Board for STM32F107VCT6
-*** STM32F4-Discovery - ST Discovery kit for STM32F407/417 lines
-*** STM32F429I-Discovery - ST Discovery kit for STM32F429/439 lines
-*** generic  - Generic Cortex-M board; use -mcu to define the device
-** Supported MCUs:
-*** STM32F103RB
-*** STM32F107VC
-*** STM32F405RG
-*** STM32F407VG
-*** STM32F407ZG
-*** STM32F411RE
-*** STM32F429ZI
-*** STM32L152RE
+  * Supported boards:
+    * Mapple - LeafLab Arduino-style STM32 microcontroller board (r5)
+    * NUCLEO-F103RB -  ST Nucleo Development Board for STM32 F1 series
+    * NUCLEO-F411RE - ST Nucleo Development Board for STM32 F4 series
+    * NetduinoGo  - Netduino GoBus Development Board with STM32F4
+    * NetduinoPlus2 - Netduino Development Board with STM32F4
+    * OLIMEXINO-STM32 - Olimex Mapple (Arduino-like) Development Board
+    * STM32-E407 - Olimex Development Board for STM32F407ZGT6
+    * STM32-H103 - Olimex Header Board for STM32F103RBT6
+    * STM32-P103 - Olimex Prototype Board for STM32F103RBT6
+    * STM32-P107 - Olimex Prototype Board for STM32F107VCT6
+    * STM32F4-Discovery - ST Discovery kit for STM32F407/417 lines
+    * STM32F429I-Discovery - ST Discovery kit for STM32F429/439 lines
+    * generic  - Generic Cortex-M board; use -mcu to define the device
+  * Supported MCUs:
+    * STM32F103RB
+    * STM32F107VC
+    * STM32F405RG
+    * STM32F407VG
+    * STM32F407ZG
+    * STM32F411RE
+    * STM32F429ZI
+    * STM32L152RE
 
 ### 2015-08-01 
 
 * version 2.3.50-201508012000-dev released
-** Supported boards:
-*** Mapple - LeafLab Arduino-style STM32 microcontroller board (r5)
-*** NUCLEO-F103RB -  ST Nucleo Development Board for STM32 F1 series
-*** NetduinoGo  - Netduino GoBus Development Board with STM32F4
-*** NetduinoPlus2 - Netduino Development Board with STM32F4
-*** OLIMEXINO-STM32 - Olimex Mapple (Arduino-like) Development Board
-*** STM32-E407 - Olimex Development Board for STM32F407ZGT6
-*** STM32-H103 - Olimex Header Board for STM32F103RBT6
-*** STM32-P103 - Olimex Prototype Board for STM32F103RBT6
-*** STM32-P107 - Olimex Prototype Board for STM32F107VCT6
-*** STM32F4-Discovery - ST Discovery kit for STM32F407/417 lines
-*** STM32F429I-Discovery - ST Discovery kit for STM32F429/439 lines
-*** generic  - Generic Cortex-M board; use -mcu to define the device
-:
-** Supported MCUs:
-*** STM32F103RB
-*** STM32F107VC
-*** STM32F405RG
-*** STM32F407VG
-*** STM32F407ZG
-*** STM32F429ZI
-*** STM32L152RE
-:
+  * Supported boards:
+    * Mapple - LeafLab Arduino-style STM32 microcontroller board (r5)
+    * NUCLEO-F103RB -  ST Nucleo Development Board for STM32 F1 series
+    * NetduinoGo  - Netduino GoBus Development Board with STM32F4
+    * NetduinoPlus2 - Netduino Development Board with STM32F4
+    * OLIMEXINO-STM32 - Olimex Mapple (Arduino-like) Development Board
+    * STM32-E407 - Olimex Development Board for STM32F407ZGT6
+    * STM32-H103 - Olimex Header Board for STM32F103RBT6
+    * STM32-P103 - Olimex Prototype Board for STM32F103RBT6
+    * STM32-P107 - Olimex Prototype Board for STM32F107VCT6
+    * STM32F4-Discovery - ST Discovery kit for STM32F407/417 lines
+    * STM32F429I-Discovery - ST Discovery kit for STM32F429/439 lines
+    * generic  - Generic Cortex-M board; use -mcu to define the device
+  * Supported MCUs:
+    * STM32F103RB
+    * STM32F107VC
+    * STM32F405RG
+    * STM32F407VG
+    * STM32F407ZG
+    * STM32F429ZI
+    * STM32L152RE
 * stm32-nucleo-boards.c: NUCLEO-F103RB image added
 * image for NUCLEO-F411RE added; board not enabled
 
