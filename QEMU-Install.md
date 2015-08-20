@@ -6,7 +6,7 @@ The **GNU ARM Eclipse QEMU** is a fork of the public open-source [QEMU](http://w
 
 All **GNU ARM Eclipse QEMU** versions are available from the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/) page. To ease the file selection, platform specific subfolders were created.
 
-![The QEMU download section.](http://gnuarmeclipse.livius.net/blog/wp-content/uploads/2015/04/QEMUdownload.png)
+![The QEMU download section.](images/QEMUdownload.png)
 
 # Install
 
