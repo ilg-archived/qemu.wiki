@@ -8,5 +8,5 @@
 * [The QEMU plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/)
 
 ## Developer
-* [How to build QEMU](How-to-build-QEMU) (using Docker containers)
+* [How to build](How-to-build-QEMU) (using Docker containers)
 * [Change log](Change-Log)
