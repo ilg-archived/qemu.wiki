@@ -2,6 +2,8 @@ _Aug 16, 2015_
 
 Version 2.3.50-201508161112 is a maintenance partial release, fixing the GNU/Linux distribution.
 
+[Binary files »](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150816)
+
 The following issues were addressed:
 * the build script for the GNU/Linux distribution did not generate the correct was **rpath** for the executable and shared libraries, as per [support-request:#160](https://sourceforge.net/p/gnuarmeclipse/support-requests/160/); fixed.
 
