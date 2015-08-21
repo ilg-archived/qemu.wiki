@@ -72,7 +72,7 @@ A problem affecting QEMU graphical features was discovered: ~~on Windows, if the
 
 # Download
 
-The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150801).
+The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150801) page.
 
 The MD5 sums of the files are:
 ```
@@ -94,4 +94,4 @@ gnuarmeclipse-qemu-win64-2.3.50-201508051820-dev-setup.exe
 
 **[Aug 5, 2015 update]**
 
-The 64-bits Windows package was added as a new GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150805).
+The 64-bits Windows package was added as a new GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150805) page.
