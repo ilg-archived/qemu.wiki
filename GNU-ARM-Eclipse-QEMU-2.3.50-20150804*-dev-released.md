@@ -15,9 +15,6 @@ Known problems
 
 * ~~due to a wrong **rpath** definitions, in certain conditions, the GNU/Linux distribution failed to start;~~ **fixed with release 2.3.50-201508161112-dev**.
 
-**[2015-08-16 update]**
-
-The GNU/Linux binaries were republished, fixing the rpath problem, as per [support-request:#160](https://sourceforge.net/p/gnuarmeclipse/support-requests/160/).
 
 The MD5 sums of the files are:
 
@@ -33,7 +30,14 @@ gnuarmeclipse-qemu-osx-2.3.50-201508041609-dev.pkg
 
 13713073d9e3e036bb518ae34801c34b  
 gnuarmeclipse-qemu-win32-2.3.50-201508041609-dev-setup.exe
+```
 
+**[2015-08-16 update]**
+
+The GNU/Linux binaries were republished, fixing the rpath problem, as per [support-request:#160](https://sourceforge.net/p/gnuarmeclipse/support-requests/160/).
+
+The MD5 sums of the files are:
+```
 e6d58d4174aa3b4e42c050da73e52eb2  
 gnuarmeclipse-qemu-debian32-2.3.50-201508161112-dev.tgz
 
