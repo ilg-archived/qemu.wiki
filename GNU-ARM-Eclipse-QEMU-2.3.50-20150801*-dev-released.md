@@ -20,6 +20,7 @@ The following boards are fully supported in graphical mode:
 * **STM32F4-Discovery** - ST Discovery kit for STM32F407/417 lines
 * **STM32F429I-Discovery** - ST Discovery kit for STM32F429/439 lines
 * **generic** - Generic Cortex-M board; use -mcu to define the device
+
 Note: the rest of the boards listed in the previous QEMU post will be added in future releases.
 
 # Supported MCUs
