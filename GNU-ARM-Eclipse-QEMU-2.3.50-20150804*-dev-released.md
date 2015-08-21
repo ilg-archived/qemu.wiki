@@ -2,6 +2,7 @@ _Aug 4, 2015_
 
 Version 2.3.50-201508041609 is a maintenance release.
 
+[Binary files »](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804)
 
 The following bugs were addressed:
 
