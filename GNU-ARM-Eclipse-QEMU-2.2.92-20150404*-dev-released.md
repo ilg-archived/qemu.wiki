@@ -1,6 +1,6 @@
 _Apr 04, 2015_
 
-This is the initial release of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki/The-GNU-ARM-Eclipse-QEMU). It is mainly a technology preview (most of the supported boards are present, but functionality is limited and only projects created with the generic Cortex-M3 template are supported).
+This is the initial release of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki/). It is mainly a technology preview (most of the supported boards are present, but functionality is limited and only projects created with the generic Cortex-M3 template are supported).
 
 [Binary files »](https://github.com/gnuarmeclipse/qemu/releases/edit/gae-2.2.92-20150404)
 
