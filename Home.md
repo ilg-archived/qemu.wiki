@@ -18,4 +18,4 @@ Other links:
 * [Docker images](https://registry.hub.docker.com/u/ilegeul/)
 
 ## Releases
-* [[GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released]] [Release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404)
+* [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev](GNU-ARM-Eclipse-QEMU-2.2.92-20150404%2A-dev-released) [(release)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404)
