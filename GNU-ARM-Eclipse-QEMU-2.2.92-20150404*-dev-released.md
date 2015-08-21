@@ -1,4 +1,4 @@
-_Apr 04, 2015_
+_Apr 4, 2015_
 
 This is the initial release of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki/). It is mainly a technology preview (most of the supported boards are present, but functionality is limited and only projects created with the generic Cortex-M3 template are supported).
 
@@ -61,4 +61,4 @@ The **GNU ARM Eclipse QEMU** is by design intended to be integrated with the **G
 
 # Known problems
 
-The 64-bit version for Windows has some DLL problems and does not start; it was deleted from the SourceForge files section; until a solution is found, the 32-bit version of QEMU can be used on Windows 64-bit.
+~~The 64-bits version for Windows has some DLL problems and does not start;~~ it was deleted from the released files section; until a solution is found, the 32-bits version of QEMU can be used on Windows 64-bits; **fixed in 2.3.50-201508051820-dev**.
