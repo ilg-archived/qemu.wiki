@@ -2,13 +2,13 @@
 
 The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subproject is a fork of [QEMU](http://wiki.qemu.org/Main_Page) (an open source machine emulator), intended to provide support for Cortex-M emulation in GNU ARM Eclipse. The source code is part of the **GNU ARM Eclipse** project, and is available from [GitHub](https://github.com/gnuarmeclipse/qemu). Binary packages are also available from [SourceForge](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/).
 
-## User
+## How to use
 * [Overview](The-GNU-ARM-Eclipse-QEMU)
 * [Install](QEMU-Install)
 * [The QEMU plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/)
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
-## Developer
+## How it works
 * [How to build](How-to-build-QEMU) (using Docker containers)
 * [Change log](Change-Log)
 
