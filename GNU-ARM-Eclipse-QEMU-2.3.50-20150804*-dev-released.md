@@ -4,20 +4,20 @@ Version 2.3.50-201508041609 is a maintenance release.
 
 [Binary files »](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804)
 
-The following bugs were addressed:
+# Addressed issues
 
 * the problem affecting the graphical rendering was identified; an explicit event loop was added and rendering seems ok now, on all platforms, including Windows.
 
-New features:
+# New features
 
 * the **NUCLEO-F411RE** board was added, using **STM32F411RE** device.
 
-The new QEMU can be downloaded from the SourceForge [QEMU](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/) section.
-
-Known problems
+# Known problems
 
 * ~~due to a wrong **rpath** definitions, in certain conditions, the GNU/Linux distribution failed to start;~~ **fixed in release 2.3.50-201508161112-dev**.
 
+# Download
+The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804) page.
 
 The MD5 sums of the files are:
 
