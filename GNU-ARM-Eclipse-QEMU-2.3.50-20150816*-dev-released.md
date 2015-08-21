@@ -4,8 +4,11 @@ Version 2.3.50-201508161112 is a maintenance partial release, fixing the GNU/Lin
 
 [Binary files »](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150816)
 
-The following issues were addressed:
+# Addressed issues
 * the build script for the GNU/Linux distribution did not generate the correct was **rpath** for the executable and shared libraries, as per [support-request:#160](https://sourceforge.net/p/gnuarmeclipse/support-requests/160/); fixed.
+
+# Download
+The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150816) page.
 
 The MD5 sums of the files are:
 ```
