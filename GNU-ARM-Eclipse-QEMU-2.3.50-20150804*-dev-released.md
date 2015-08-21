@@ -7,7 +7,7 @@ The following bugs were addressed:
 
 New features:
 
-* the NUCLEO-F411RE board was added, using STM32F411RE device.
+* the **NUCLEO-F411RE** board was added, using **STM32F411RE** device.
 
 The new QEMU can be downloaded from the SourceForge [QEMU](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/) section.
 
