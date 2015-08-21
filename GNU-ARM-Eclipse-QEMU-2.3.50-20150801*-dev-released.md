@@ -1,4 +1,4 @@
-**Aug 01, 2015**
+_Aug 01, 2015_
 
 Version 2.3.50-201508012214 is the first production release of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki). It supports a range of STM boards, and fully implements the user LEDs available on these boards, presenting them graphically, in real time animation, over the board picture.
 
