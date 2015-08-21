@@ -15,7 +15,7 @@ The new QEMU can be downloaded from the SourceForge [QEMU](https://sourceforge.n
 
 Known problems
 
-* ~~due to a wrong **rpath** definitions, in certain conditions, the GNU/Linux distribution failed to start;~~ **fixed with release 2.3.50-201508161112-dev**.
+* ~~due to a wrong **rpath** definitions, in certain conditions, the GNU/Linux distribution failed to start;~~ **fixed in release 2.3.50-201508161112-dev**.
 
 
 The MD5 sums of the files are:
