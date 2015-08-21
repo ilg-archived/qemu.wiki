@@ -16,3 +16,6 @@ Other links:
 * [QEMU Binaries for Windows](http://qemu.weilnetz.de)
 * the original [QEMU Windows build page](http://wiki.qemu.org/Hosts/W32)
 * [Docker images](https://registry.hub.docker.com/u/ilegeul/)
+
+## Releases
+* [[GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released]] [Release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404)
