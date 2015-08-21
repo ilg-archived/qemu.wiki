@@ -1,4 +1,4 @@
-Version 2.3.50-201508041609 is a maintenance release.
+[Aug 04] Version 2.3.50-201508041609 is a maintenance release.
 
 
 The following bugs were addressed:
