@@ -62,3 +62,6 @@ The **GNU ARM Eclipse QEMU** is by design intended to be integrated with the **G
 # Known problems
 
 ~~The 64-bits version for Windows has some run-time problems and does not execute properly;~~ it was deleted from the released files section; until a solution will be available, the 32-bits version of QEMU can be used on Windows 64-bits; **fixed in release 2.3.50-201508051820-dev**.
+
+# Download
+The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404) page. 
