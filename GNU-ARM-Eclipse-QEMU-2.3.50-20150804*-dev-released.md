@@ -1,6 +1,6 @@
 _Aug 4, 2015_ 
 
-Version 2.3.50-201508041609 is a maintenance release.
+Version 2.3.50-201508041609 is a maintenance release, fixing the graphical rendering on Windows and adding support for NUCLEO-F411RE.
 
 [Binary files »](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804)
 
