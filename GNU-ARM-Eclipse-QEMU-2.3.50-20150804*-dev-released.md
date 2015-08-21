@@ -17,7 +17,7 @@ Known problems
 
 **[2015-08-16 update]**
 
-The GNU/Linux binaries were republished, fixing the rpath problem, as per [support-request:#160].
+The GNU/Linux binaries were republished, fixing the rpath problem, as per [support-request:#160](https://sourceforge.net/p/gnuarmeclipse/support-requests/160/).
 
 The MD5 sums of the files are:
 
