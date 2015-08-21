@@ -4,7 +4,7 @@ This is the initial release of the [GNU ARM Eclipse QEMU](https://github.com/gnu
 
 # Supported boards
 
-The boards initially added to GNU ARM Eclipse QEMU are:
+The boards initially added to **GNU ARM Eclipse QEMU** are:
 
 * EK-TM4C123GXL – TI Tiva C Series TM4C123GXL LaunchPad Evaluation Kit (Experimental)
 * FRDM-K20D50M – Freescale Freedom Development Platform for Kinetis K20 USB MCUs (Experimental)
@@ -55,8 +55,8 @@ As clearly marked, support for these boards is **experimental.** The boards gene
 
 # Eclipse plug-in
 
-The GNU ARM Eclipse QEMU is by design intended to be integrated with the GNU ARM Eclipse plug-ins. QEMU behaves like a GDB server, allowing to load the application into processor memory and debug as any real board. (Note: the Eclipse plug-in will be available shortly).
+The **GNU ARM Eclipse QEMU** is by design intended to be integrated with the **GNU ARM Eclipse plug-ins**. QEMU behaves like a GDB server, allowing to load the application into processor memory and debug as any real board. (Note: the Eclipse plug-in will be available shortly).
 
 # Known problems
 
-The 64-bit version for Windows has some DLL problems and does not start; it was deleted from the SourceForge folder; until a solution is found, the 32-bit version of QEMU can be used on Windows 64-bit.
+The 64-bit version for Windows has some DLL problems and does not start; it was deleted from the SourceForge files section; until a solution is found, the 32-bit version of QEMU can be used on Windows 64-bit.
