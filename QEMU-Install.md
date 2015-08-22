@@ -1,18 +1,20 @@
-# Overview
+# QEMU Install
+
+## Overview
 
 The **GNU ARM Eclipse QEMU** is a fork of the public open-source [QEMU](http://wiki.qemu.org/Main_Page) project, customised for more support of Cortex-M cores, and a better integration with the **GNU ARM QEMU Debugging** plug-in.
 
-# Download
+## Download
 
 All **GNU ARM Eclipse QEMU** versions are available from the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/) page. To ease the file selection, platform specific subfolders were created.
 
 ![The QEMU download section.](images/sourceforge-download.png)
 
-# Install
+## Install
 
 The details of installing the **GNU ARM Eclipse QEMU** on various platforms are presented below, for each platform.
 
-## Windows
+### Windows
 
 For user convenience, the Windows versions of **GNU ARM Eclipse QEMU** are packed as Windows setup wizards. Go to the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/Windows/) page and download the latest version named like:
 
@@ -43,10 +45,10 @@ To check if QEMU starts, use the following command:
     GNU ARM Eclipse 32-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
 
-### Drivers
+#### Drivers
 For usual Cortex-M emulation, there are no special drivers required.
 
-## OS X
+### OS X
 
 For user convenience, the OS X version of GNU ARM Eclipse QEMU is packed as an OS X install package. Go to the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/OS%20X/) page and download the latest version named like:
 
@@ -72,7 +74,7 @@ To check if QEMU starts, use:
     GNU ARM Eclipse 64-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
 
-## GNU/Linux
+### GNU/Linux
 
 The GNU/Linux versions of GNU ARM Eclipse QEMU are packed as TGZ archives. Go to the [SourceForge files](https://sourceforge.net/projects/gnuarmeclipse/files/QEMU/GNU%20Linux/) page and download the latest version named like:
 
@@ -95,13 +97,13 @@ To check if QEMU starts and is recent, use:
     GNU ARM Eclipse 64-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
 
-### UDEV & Drivers
+#### UDEV & Drivers
 For usual Cortex-M emulation, there are no special UDEV definitions or drivers required.
 
-# QEMU Debugging plug-ins
+## QEMU Debugging plug-ins
 
 The QEMU debugging **plug-ins are not included** in these packages, and need to be installed as usual.
 
-# Next
+## Next
 
 How to use the QEMU debugging Eclipse plug-in
