@@ -9,8 +9,8 @@ The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subprojec
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
 ## How it works
-* [How to build](How-to-build-QEMU) (using Docker containers)
-* [Change log](Change-Log)
+* [[How to build]] (using Docker containers)
+* [[Change log]]
 
 Other links:
 * [QEMU Binaries for Windows](http://qemu.weilnetz.de)
