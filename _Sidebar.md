@@ -6,3 +6,5 @@
 **[How it works](https://github.com/gnuarmeclipse/qemu/wiki#how-it-works)**
 * [[How to build]]
 * [[Change log]]
+
+**[Releases](https://github.com/gnuarmeclipse/qemu/wiki#releases)**
