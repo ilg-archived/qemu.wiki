@@ -1,1 +1,1 @@
-[[Home]] | Copyright © 2015 Liviu Ionescu
+[[Home]] | [Releases](https://github.com/gnuarmeclipse/qemu/wiki#releases) | Copyright © 2015 Liviu Ionescu
