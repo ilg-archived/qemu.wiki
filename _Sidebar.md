@@ -3,6 +3,6 @@
 * [[Install]]
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
-**How it works**
+**[How it works](https://github.com/gnuarmeclipse/qemu/wiki#how-it-works)**
 * [[How to build]]
 * [[Change log]]
