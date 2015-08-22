@@ -1,6 +1,6 @@
 **How to use**
 * [[Overview]]
-* [Install](QEMU-Install)
+* [[Install]]
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
 **How it works**
