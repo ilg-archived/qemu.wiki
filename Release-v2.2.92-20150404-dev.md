@@ -1,10 +1,12 @@
+# GNU ARM Eclipse QEMU 2.2.92-20150404*-dev released
+
 _Apr 4, 2015_
 
 This is the initial release of the [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki/). It is mainly a technology preview (most of the supported boards are present, but functionality is limited and only projects created with the generic Cortex-M3 template are supported).
 
 [Binary files »](https://github.com/gnuarmeclipse/qemu/releases/edit/gae-2.2.92-20150404)
 
-# Supported boards
+## Supported boards
 
 The boards initially added to **GNU ARM Eclipse QEMU** are:
 
@@ -49,19 +51,19 @@ The boards initially added to **GNU ARM Eclipse QEMU** are:
 
 As clearly marked, support for these boards is **experimental.** The boards generally include the right ARM core ID and should reflect the real memory banks, but since currently QEMU supports only Cortex-M3 cores, the boards behave like Cortex-M3 cores, so the emulation is not yet very accurate.
 
-# Changes from QEMU 2.2.92
+## Changes from QEMU 2.2.92
 
 * **-verbose** added, with multiple levels to increase verbosity; the first level of verbosity is always enabled by the plug-in, to get the feedback required when starting the server backend for the debugging session;
 * **-semihosting-cmdline** added, to define the semihosting command line, required when running unit tests;
 * build script for OS X, Debian 32-bit/64-bit and Windows 32-bit/64-bit (using MinGW-w64) added; the required libraries are build locally
 
-# Eclipse plug-in
+## Eclipse plug-in
 
 The **GNU ARM Eclipse QEMU** is by design intended to be integrated with the **GNU ARM Eclipse plug-ins**. QEMU behaves like a GDB server, allowing to load the application into processor memory and debug as any real board. (Note: the Eclipse plug-in will be available shortly).
 
-# Known problems
+## Known problems
 
 ~~The 64-bits version for Windows has some run-time problems and does not execute properly;~~ it was deleted from the released files section; until a solution will be available, the 32-bits version of QEMU can be used on Windows 64-bits; **fixed in release 2.3.50-201508051820-dev**.
 
-# Download
+## Download
 The new QEMU can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404) page. 
