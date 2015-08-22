@@ -18,8 +18,8 @@ Other links:
 * [Docker images](https://registry.hub.docker.com/u/ilegeul/)
 
 ## Releases
-* [GNU ARM Eclipse QEMU 2.3.50-20150816*-dev](GNU-ARM-Eclipse-QEMU-2.3.50-20150816*-dev-released) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150816)
-* [GNU ARM Eclipse QEMU 2.3.50-20150805*-dev](GNU-ARM-Eclipse-QEMU-2.3.50-20150805*-dev-released) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150805)
-* [GNU ARM Eclipse QEMU 2.3.50-20150804*-dev](GNU-ARM-Eclipse-QEMU-2.3.50-20150804*-dev-released) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804)
-* [GNU ARM Eclipse QEMU 2.3.50-20150801*-dev ](GNU-ARM-Eclipse-QEMU-2.3.50-20150801*-dev-released) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150801)
-* [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev](GNU-ARM-Eclipse-QEMU-2.2.92-20150404%2A-dev-released) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404)
+* [GNU ARM Eclipse QEMU 2.3.50-20150816*-dev](Release-v2.3.50-20150816) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150816)
+* [GNU ARM Eclipse QEMU 2.3.50-20150805*-dev](Release-v2.3.50-20150805) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150805)
+* [GNU ARM Eclipse QEMU 2.3.50-20150804*-dev](Release-v2.3.50-20150804) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150804)
+* [GNU ARM Eclipse QEMU 2.3.50-20150801*-dev ](Release-v2.3.50-20150801) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.3.50-20150801)
+* [GNU ARM Eclipse QEMU 2.2.92-20150404*-dev](Release-v2.2.92-20150404) [(download)](https://github.com/gnuarmeclipse/qemu/releases/tag/gae-2.2.92-20150404)
