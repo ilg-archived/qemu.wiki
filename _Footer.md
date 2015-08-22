@@ -1,1 +1,1 @@
-[[Home]] | [How to use](https://github.com/gnuarmeclipse/qemu/wiki#how-to-use) | [Releases](https://github.com/gnuarmeclipse/qemu/wiki#releases) | [How it works](https://github.com/gnuarmeclipse/qemu/wiki#how-it-works) | Copyright © 2015 Liviu Ionescu
+[[Home]] | [How to use](https://github.com/gnuarmeclipse/qemu/wiki#how-to-use) | [How it works](https://github.com/gnuarmeclipse/qemu/wiki#how-it-works) | [Releases](https://github.com/gnuarmeclipse/qemu/wiki#releases) | Copyright © 2015 Liviu Ionescu
