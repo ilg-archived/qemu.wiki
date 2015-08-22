@@ -11,9 +11,9 @@ Adding emulator support to GNU ARM Eclipse took quite some time to materialise. 
 
 # Why GNU ARM Eclipse QEMU?
 
-QEMU is a great project, but its original focus was to emulate boards with large cores, usually application class, able to run Unix/Linux kernels. Support for bare metal Cortex-M based boards was available only for a very limited range of Cortex-M3 cores, so of liitle use in GNU ARM Eclipse.
+QEMU is a great project, but its original focus was to emulate boards with large cores, usually application class, able to run Unix/Linux kernels. Support for bare metal Cortex-M based boards was available only for a very limited range of Cortex-M3 cores, so of little use in GNU ARM Eclipse.
 
-Even more, support for semihosting in the the public QEMU version was broken, and the verbosity required for integration with the QEMU plug-in was missing, so it could not be used with the GNU ARM Eclipse plug-ins.
+Even more, support for semihosting in the public QEMU version was broken, and the verbosity required for integration with the QEMU plug-in was missing, so it could not be used with the GNU ARM Eclipse plug-ins.
 
 # Overview
 
