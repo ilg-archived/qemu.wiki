@@ -1,7 +1,5 @@
-[[Home]]
-
 **How to use**
-* [Overview](The-GNU-ARM-Eclipse-QEMU)
+* [[Overview]]
 * [Install](QEMU-Install)
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
