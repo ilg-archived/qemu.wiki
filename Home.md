@@ -4,7 +4,7 @@ The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subprojec
 
 ## How to use
 * [[Overview]]
-* [Install](QEMU-Install)
+* [[Install]]
 * [The QEMU plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/)
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
