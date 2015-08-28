@@ -8,7 +8,7 @@ The [GNU ARM Eclipse QEMU](https://github.com/gnuarmeclipse/qemu/wiki) subprojec
 * [The QEMU debugging plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/)
 * [Support](https://github.com/gnuarmeclipse/qemu/issues/1)
 
-## How it works
+## How to build
 * [[How to build]] (using Docker containers)
 * [[Change log]]
 
