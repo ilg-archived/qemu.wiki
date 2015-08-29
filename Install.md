@@ -33,7 +33,7 @@ It is recommended to keep the default install location:
 
 The default install location is:
 
-    C:\Program Files\GNU ARM Eclipse\QEMU\${version}
+* `C:\Program Files\GNU ARM Eclipse\QEMU\${version}`
 
 The result is a structure like:
 
@@ -41,9 +41,11 @@ The result is a structure like:
 
 To check if QEMU starts, use the following command:
 
+```
     C:\>"\Program Files\GNU ARM Eclipse\QEMU\2.2.92-201504041652-dev\bin\qemu-system-gnuarmeclipse.exe" --version
     GNU ARM Eclipse 32-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
+```
 
 #### Drivers
 For usual Cortex-M emulation, there are no special drivers required.
@@ -62,7 +64,7 @@ Run the install as usual.
 
 The package is installed in:
 
-* /Applications/GNU ARM Eclipse/QEMU/${version}
+* `/Applications/GNU ARM Eclipse/QEMU/${version}`
 
 and the result is a folder structure similar to:
 
@@ -70,9 +72,11 @@ and the result is a folder structure similar to:
 
 To check if QEMU starts, use:
 
+```
     $ /Applications/GNU\ ARM\ Eclipse/QEMU/2.2.92-201504041609-dev/bin/qemu-system-gnuarmeclipse --version
     GNU ARM Eclipse 64-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
+```
 
 ### GNU/Linux
 
@@ -87,15 +91,17 @@ Note: if your distribution already provides ready to run QEMU binaries, they cur
 
 To install this package, unpack the distribution archive and copy it to:
 
-* /opt/gnuarmeclipse/qemu/${version}
+* `/opt/gnuarmeclipse/qemu/${version}`
 
 Note: although perfectly possible to install it in any location, it is recommended to use this location, since by default the plug-in searches for the executable in this location.
 
 To check if QEMU starts and is recent, use:
 
+```
     $ /opt/gnuarmeclipse/qemu/debian64-2.2.92-201504041716-dev/bin/qemu-system-gnuarmeclipse.exe" --version
     GNU ARM Eclipse 64-bit QEMU emulator version 2.2.92
     Copyright (c) 2003-2008 Fabrice Bellard
+```
 
 #### UDEV & Drivers
 For usual Cortex-M emulation, there are no special UDEV definitions or drivers required.
