@@ -123,18 +123,28 @@ both located in the doc folder in the install location. The official QEMU site a
 
 All provide a lot of information about QEMU, but do not go into much detail related to Cortex-M.
 
+## Download
+
+All **GNU ARM Eclipse QEMU** versions are available from the GitHub [QEMU Releases](https://github.com/gnuarmeclipse/qemu/releases) page. Identify the **Latest release** entry and carefully read the release page.
+
+![The QEMU Download section.](images/2015/github-gae-qemu-releases.png)
+
+## Install
+
+The details of installing the **GNU ARM Eclipse QEMU** on various platforms are presented in a dedicated [[Install]] page.
+
 ## Testing
 
 The recommended method to test QEMU is using the new QEMU Debugging plug-in; create a test project using the [blinky](http://gnuarmeclipse.livius.net/blog/blinky-project/) **STM32F4xx C/C++ Project** template or even the **Hello World ARM Cortex-M C/C++ Project** template and run it as explained in the [QEMU debugging Eclipse plug-in](http://gnuarmeclipse.livius.net/blog/qemu-debugging/) page.
 
 ## Updates
 
-The current version of the **GNU ARM Eclipse QEMU** is a fork of the public open source project QEMU. It is planned to follow the releases of QEMU and also follow the GNU ARM Eclipse release schedule, for the specific features.
+As a fork of the public open source project QEMU, it is planned that the **GNU ARM Eclipse QEMU** will follow the releases of QEMU and also follow the GNU ARM Eclipse release schedule, for the specific features.
 
 ## Change log
 
-The change log is available as a separate [wiki](Change-Log) page.
+The change log is available as a separate [[Change-log]] page.
 
 ## Build details
 
-For those interested on the procedure used to build the QEMU packages, there are dedicated pages on the [project wiki](How-to-build-QEMU). However, the ultimate source for details is the build script itself, available from the repository (the build-quemu.sh file, in the scripts folder).
+For those interested on the procedure used to build these packages, please read the [[How to build]] page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
