@@ -6,6 +6,19 @@ If you already know the general facts about QEMU, you can directly skip to:
 * [QEMU install](QEMU-Install/)
 * [QEMU plug-in usage](http://gnuarmeclipse.livius.net/blog/qemu-debugging/#QEMU_plug-in_usage)
 
+## Contents
+1. [Why QEMU?](#why-qemu)
+1. [Why GNU ARM Eclipse QEMU?](#why-gnu-arm-eclipse-qemu)
+1. [Overview](#overview)
+1. [Benefits](#benefits)
+1. [Supported boards and MCUs](#supported-boards-and-mcus)
+1. [Limitations](#limitations)
+1. [Documentation](#documentation)
+1. [Testing](#testing)
+1. [Updates](#updates)
+1. [Change log](#change-log)
+1. [Build details](#build-details)
+
 ## Why QEMU?
 
 Adding emulator support to GNU ARM Eclipse took quite some time to materialise. By the end of 2014 the decision was made to use [QEMU](http://wiki.qemu.org/Main_Page), the long-standing open-source multi-platform emulator. It is mature, it provides a good framework for emulation, it implements a GDB server, it provides support for semihosting, and although it does not intend to accurately simulate processor time behaviour, it does keep a quite accurate track of time when emulating timer interrupts, so it can also be used to emulate applications using RTOS-es.
