@@ -14,6 +14,8 @@ If you already know the general facts about QEMU, you can directly skip to:
 1. [Supported boards and MCUs](#supported-boards-and-mcus)
 1. [Limitations](#limitations)
 1. [Documentation](#documentation)
+1. [Download](#download)
+1. [Install](#install)
 1. [Testing](#testing)
 1. [Updates](#updates)
 1. [Change log](#change-log)
