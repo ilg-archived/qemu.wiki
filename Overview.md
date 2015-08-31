@@ -145,7 +145,7 @@ As a fork of the public open source project QEMU, it is planned that the **GNU A
 
 ## Change log
 
-The change log is available as a separate [[Change-log]] page.
+The change log is available as a separate [[Change log]] page.
 
 ## Build details
 
