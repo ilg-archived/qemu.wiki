@@ -1,4 +1,5 @@
 # The GNU ARM Eclipse QEMU
+
 ## Quicklinks
 
 If you already know the general facts about QEMU, you can directly skip to:
@@ -129,11 +130,11 @@ All provide a lot of information about QEMU, but do not go into much detail rela
 
 All **GNU ARM Eclipse QEMU** versions are available from the GitHub [QEMU Releases](https://github.com/gnuarmeclipse/qemu/releases) page. Identify the **Latest release** entry and carefully read the release page.
 
-![The QEMU Download section.](images/2015/github-gae-qemu-releases.png)
+![The QEMU Download section.](https://github.com/gnuarmeclipse/qemu/wiki/images/2015/github-gae-qemu-releases.png)
 
 ## Install
 
-The details of installing the **GNU ARM Eclipse QEMU** on various platforms are presented in a dedicated [[Install]] page.
+The details of installing the **GNU ARM Eclipse QEMU** on various platforms are presented in a dedicated [Install](Install) page.
 
 ## Testing
 
@@ -145,8 +146,9 @@ As a fork of the public open source project QEMU, it is planned that the **GNU A
 
 ## Change log
 
-The change log is available as a separate [[Change log]] page.
+The change log is available as a separate [Change log](Change-log) page.
 
 ## Build details
 
-For those interested on the procedure used to build these packages, please read the [[How to build]] page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
+For those interested on the procedure used to build these packages, please read the [How to build](How-to-build) page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
+
